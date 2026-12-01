@@ -3,6 +3,18 @@
     <channel>
         <title>Flowstate</title>
         <item>
+            <title>0.2</title>
+            <pubDate>Tue, 01 Dec 2026 18:08:41 +0700</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Tasks now support line wrapping, notes, web links, and Schedule as Block, with clearer field outlines and full copy-paste support.
+- Switch tabs faster with ⌘1, ⌘2 and ⌘3, new two-state tab icons, upgraded sounds, and realistic alternating mechanical ticking.
+- Optional local assistant connector in Settings › General › Assistants (off by default) with one-click setup for Mac AI assistants and Undo.
+]]></description>
+            <enclosure url="https://github.com/xyiencefiction/flowstate-releases/releases/download/v0.2/Flowstate-0.2.dmg" length="6678763" type="application/octet-stream" sparkle:edSignature="xX9bC7vgl4w4EhIPLJk8Z6ggFpBf3FGWYTqqRz5hPkIJ8YVN5L5IOpOznR2ISdcI8yQo71cICshnmSGtRkSnDg=="/>
+        </item>
+        <item>
             <title>0.1</title>
             <pubDate>Sat, 21 Nov 2026 11:25:47 +0700</pubDate>
             <sparkle:version>2</sparkle:version>

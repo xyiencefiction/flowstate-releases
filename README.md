@@ -50,18 +50,38 @@ small dot appears on the **Settings** tab inside Flowstate: open
 not see the "Not Opened" message again, and your tasks, blocks and settings
 stay where they are.
 
+## Connect an assistant
+
+Flowstate works with local Mac assistants (Antigravity / Gemini, Claude
+Desktop, Claude Code, Codex and ChatGPT Desktop) over MCP. It is **off by
+default**. To turn it on:
+
+1. Open **Settings › General › Assistants** and turn on **Let assistants
+   connect**.
+2. Choose **Read only** or **Read and change**.
+3. Click **Copy setup** for your assistant, then paste or run the copied setup
+   while Flowstate is open.
+
+If an assistant changes your tasks or blocks, **Settings › General ›
+Assistants** shows what changed with an **Undo** button.
+
 ## Privacy
 
 In Flowstate's own words:
 
 > Your tasks, blocks and settings stay on this Mac. No account, no analytics.
 > Only the update check goes online: it reads a list of versions from GitHub.
+> If you turn on the assistant connector, a connected assistant on this Mac
+> receives only the tasks and blocks it asks for.
 
 - Your tasks, blocks and settings are files in Flowstate's own folder on your
   Mac. No account, no cloud, no analytics.
 - About once a day, Flowstate reads a short list of versions from this page
   on GitHub. It downloads a new version only when you click **Install**
   (or if you tick "Automatically download and install updates in the future").
+- The assistant connector stays off until you turn it on, talks only to
+  assistants on this Mac over a private local socket inside Flowstate's
+  container, and never opens a network port.
 
 ## Found a problem?
 
