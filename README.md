@@ -56,14 +56,23 @@ Flowstate works with local Mac assistants (Antigravity / Gemini, Claude
 Desktop, Claude Code, Codex and ChatGPT Desktop) over MCP. It is **off by
 default**. To turn it on:
 
-1. Open **Settings › General › Assistants** and turn on **Let assistants
+1. Open **Settings › Connect › Assistants** and turn on **Let assistants
    connect**.
 2. Choose **Read only** or **Read and change**.
-3. Click **Copy setup** for your assistant, then paste or run the copied setup
-   while Flowstate is open.
+3. Choose your assistant under **Copy setup for**, then paste or run the
+   copied setup where the line under it says, while Flowstate is open.
 
-If an assistant changes your tasks or blocks, **Settings › General ›
+If an assistant changes your tasks or blocks, **Settings › Connect ›
 Assistants** shows what changed with an **Undo** button.
+
+## Import from Reminders and Calendar
+
+Since 0.3, Flowstate can bring in reminders as tasks and calendar events as
+blocks. Both are **off by default**: turn on **Import from Reminders** or
+**Import from Calendar** in **Settings › Connect › Import**, and macOS asks
+once whether Flowstate may use them. Then pick what to bring in; nothing is
+imported by itself. Checking an imported task checks its reminder, and
+Flowstate never changes your calendar.
 
 ## Privacy
 
@@ -72,7 +81,10 @@ In Flowstate's own words:
 > Your tasks, blocks and settings stay on this Mac. No account, no analytics.
 > Only the update check goes online: it reads a list of versions from GitHub.
 > If you turn on the assistant connector, a connected assistant on this Mac
-> receives only the tasks and blocks it asks for.
+> receives only the tasks and blocks it asks for. If you turn on an import,
+> Flowstate reads only the reminders and events you choose; it checks off or
+> deletes a reminder only when you do that to its task, and never changes
+> your calendar.
 
 - Your tasks, blocks and settings are files in Flowstate's own folder on your
   Mac. No account, no cloud, no analytics.
@@ -82,6 +94,12 @@ In Flowstate's own words:
 - The assistant connector stays off until you turn it on, talks only to
   assistants on this Mac over a private local socket inside Flowstate's
   container, and never opens a network port.
+- The imports stay off until you turn them on. Nothing is read in the
+  background: Flowstate looks at Reminders and Calendar on this Mac only when
+  you open the picker, or when you check, uncheck or delete an imported task,
+  and brings in only what you choose. Flowstate writes to Reminders in three ways only, each for a
+  reminder you imported: it checks it off, unchecks it, or deletes it when you
+  do that to its task (a delete asks first). It never writes to Calendar.
 
 ## Found a problem?
 
