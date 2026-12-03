@@ -3,6 +3,18 @@
     <channel>
         <title>Flowstate</title>
         <item>
+            <title>0.3</title>
+            <pubDate>Fri, 04 Dec 2026 00:11:43 +0700</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- New Settings › Connect holds the assistant connector and a new import: chosen reminders become tasks and chosen calendar events become blocks (off by default). Checking an imported task checks its reminder.
+- Notes take simple Markdown (bold, italic, code, links and lists), and a task's menu starts with Add subtask, Rename, Note and Delete, plus Move to top.
+- Easier to read and to answer: more room between wrapped lines, a filled button for the answer that acts, calmer tab icons, and a see-through task while you drag it.
+]]></description>
+            <enclosure url="https://github.com/xyiencefiction/flowstate-releases/releases/download/v0.3/Flowstate-0.3.dmg" length="6925213" type="application/octet-stream" sparkle:edSignature="at7V0DbYeOOhk6m26LwaE7RxSZ5X33l4tqOmmqHHjr74iau8NtTvVAEl+vt6v6Y+WOwHAVC4OPiEzQ6lRxkECg=="/>
+        </item>
+        <item>
             <title>0.2</title>
             <pubDate>Tue, 01 Dec 2026 18:08:41 +0700</pubDate>
             <sparkle:version>3</sparkle:version>
