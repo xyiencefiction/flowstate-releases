@@ -3,6 +3,18 @@
     <channel>
         <title>Flowstate</title>
         <item>
+            <title>0.4</title>
+            <pubDate>Thu, 24 Dec 2026 20:16:17 +0700</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- New Ambience tab: twelve kinds of music, from lo-fi to synthwave, on a turntable that plays and pauses with your timer. It stays silent until you press Play.
+- Prefer your own music? Turn on Apple Music in Settings › Connect, and Flowstate becomes a remote for the Music app.
+- Tasks can have a deadline and much longer notes, and checked tasks can clear themselves after a day, a week or a month.
+]]></description>
+            <enclosure url="https://github.com/xyiencefiction/flowstate-releases/releases/download/v0.4/Flowstate-0.4.dmg" length="42255707" type="application/octet-stream" sparkle:edSignature="/zSoFZUaSoZVxCDwqFEQzcyZ5uFJfmnPowgMrrJC9VN4lsaTZpZyA30JPTYBkvoiyJX3XRvwUJhCtcEK3jcLDQ=="/>
+        </item>
+        <item>
             <title>0.3</title>
             <pubDate>Fri, 04 Dec 2026 00:11:43 +0700</pubDate>
             <sparkle:version>4</sparkle:version>

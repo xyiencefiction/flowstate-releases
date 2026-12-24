@@ -74,17 +74,32 @@ once whether Flowstate may use them. Then pick what to bring in; nothing is
 imported by itself. Checking an imported task checks its reminder, and
 Flowstate never changes your calendar.
 
+## Music while you work
+
+Since 0.4, the **Ambience** tab plays twelve kinds of music on a turntable,
+and the music plays and pauses with your timer. It stays silent until you
+press Play. The music is part of the app, so the download is larger than
+before and nothing is streamed.
+
+If you prefer your own music, turn on **Apple Music** in **Settings ›
+Connect** while the Music app is open. macOS asks once whether Flowstate may
+control Music. Flowstate is then a remote for that app: it plays and pauses
+your playlists with the timer. It is **off by default** and never changes
+your library.
+
 ## Privacy
 
 In Flowstate's own words:
 
-> Your tasks, blocks and settings stay on this Mac. No account, no analytics.
-> Only the update check goes online: it reads a list of versions from GitHub.
-> If you turn on the assistant connector, a connected assistant on this Mac
-> receives only the tasks and blocks it asks for. If you turn on an import,
-> Flowstate reads only the reminders and events you choose; it checks off or
-> deletes a reminder only when you do that to its task, and never changes
-> your calendar.
+> Your tasks, blocks and settings stay on this Mac. No account, no
+> analytics. Only the update check goes online: it reads a list of versions
+> from GitHub. If you turn on the assistant connector, a connected assistant
+> on this Mac receives only the tasks and blocks it asks for. If you turn on
+> an import, Flowstate reads only the reminders and events you choose; it
+> checks off or deletes a reminder only when you do that to its task, and
+> never changes your calendar. If you turn on Apple Music, Flowstate
+> controls the Music app on this Mac and reads the song that is playing and
+> the names of your playlists. It changes nothing in your library.
 
 - Your tasks, blocks and settings are files in Flowstate's own folder on your
   Mac. No account, no cloud, no analytics.
@@ -100,6 +115,10 @@ In Flowstate's own words:
   and brings in only what you choose. Flowstate writes to Reminders in three ways only, each for a
   reminder you imported: it checks it off, unchecks it, or deletes it when you
   do that to its task (a delete asks first). It never writes to Calendar.
+
+- Apple Music stays off until you turn it on. Flowstate then asks the Music app
+  on this Mac for the song that is playing, its cover, and your playlists and
+  their songs. It uses no network for this and changes nothing in your library.
 
 ## Found a problem?
 
